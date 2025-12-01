@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Q4 Financial Earnings | 22f1001731@ds.study.iitm.ac.in</title>
+    
+    <!-- RevealJS from CDN -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/theme/white.css">
+    
+    <!-- Syntax highlighting for code blocks -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/styles/atom-one-dark.min.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.9.0/highlight.min.js"></script>
+    <script>hljs.highlightAll();</script>
+    
+    <!-- MathJax for equations -->
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    
+    <style>
+        .email-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-family: 'Courier New', monospace;
+            font-size: 1.1em;
+            margin: 20px 0;
+            display: inline-block;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+        .financial-card {
+            background: #f8f9fa;
+            padding: 20px;
+            margin: 15px;
+            border-radius: 10px;
+            border-left: 5px solid #3498db;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .metric-value {
+            font-size: 2.5em;
+            color: #2c3e50;
+            font-weight: bold;
+        }
+        .metric-label {
+            color: #7f8c8d;
+            font-size: 0.9em;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .code-container {
+            background: #2d3436;
+            border-radius: 10px;
+            padding: 20px;
+            font-size: 0.8em;
+        }
+        pre code {
+            border-radius: 8px;
+            padding: 20px !important;
+            font-size: 0.9em;
+            line-height: 1.4;
+        }
+        .hljs {
+            background: #2d3436 !important;
+            padding: 20px !important;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+    <div class="reveal">
+        <div class="slides">
+            <!-- Slide 1: Title -->
+            <section>
+                <h1>Q4 Financial Earnings Report</h1>
+                <h3>Interactive Technical Presentation</h3>
+                <div class="email-badge">22f1001731@ds.study.iitm.ac.in</div>
+                <p>IIT Madras Data Science Program</p>
+                <aside class="notes">Welcome to our quarterly earnings presentation.</aside>
+            </section>
+
+            <!-- Slide 2: Markdown -->
+            <section data-markdown>
+                <textarea data-template>
+                    ## Financial Highlights Q4 2023
+                    
+                    ### Revenue Performance
+                    - **Total Revenue**: $15.2B (+15% YoY)
+                    - **Product Sales**: $12.1B (+12% YoY)
+                    - **Service Revenue**: $3.1B (+28% YoY)
+                    
+                    ### Profitability Metrics
+                    - **Net Income**: $3.1B (+22% YoY)
+                    - **Operating Margin**: 20.4%
+                    - **EPS**: $2.45 per share
+                    
+                    **Contact**: `22f1001731@ds.study.iitm.ac.in`
+                </textarea>
+                <aside class="notes">Markdown slide showing key financial metrics.</aside>
+            </section>
+
+            <!-- Slide 3: Animated Elements -->
+            <section>
+                <h2>Key Performance Indicators</h2>
+                <div class="financial-card fragment">
+                    <div class="metric-value">15.2%</div>
+                    <div class="metric-label">Revenue Growth YoY</div>
+                </div>
+                <div class="financial-card fragment">
+                    <div class="metric-value">20.4%</div>
+                    <div class="metric-label">Operating Margin</div>
+                </div>
+                <div class="financial-card fragment fade-up">
+                    <div class="metric-value">78%</div>
+                    <div class="metric-label">Digital Revenue Mix</div>
+                </div>
+                <aside class="notes">KPIs revealed one by one with animations.</aside>
+            </section>
+
+            <!-- Slide 4: Code with Syntax Highlighting -->
+            <section>
+                <h2>Financial Calculations</h2>
+                <p>Python code for financial analysis with syntax highlighting:</p>
+                
+                <div class="code-container">
+                    <pre><code class="language-python" data-line-numbers="1-5|7-15|17-22"># Import financial libraries
+import numpy as np
+import pandas as pd
+from datetime import datetime
+
+# Financial ratio calculations
+def calculate_financial_ratios(revenue, expenses, assets, liabilities):
+    """
+    Calculate key financial ratios
+    """
+    # Profitability ratios
+    gross_profit = revenue - expenses['cogs']
+    gross_margin = (gross_profit / revenue) * 100
+    
+    operating_profit = gross_profit - expenses['operating']
+    operating_margin = (operating_profit / revenue) * 100
+    
+    net_profit = operating_profit - expenses['tax']
+    net_margin = (net_profit / revenue) * 100
+    
+    # Liquidity ratios
+    current_ratio = assets['current'] / liabilities['current']
+    quick_ratio = (assets['current'] - assets['inventory']) / liabilities['current']
+    
+    return {
+        'gross_margin': round(gross_margin, 2),
+        'operating_margin': round(operating_margin, 2),
+        'net_margin': round(net_margin, 2),
+        'current_ratio': round(current_ratio, 2),
+        'quick_ratio': round(quick_ratio, 2)
+    }
+
+# Example usage
+financial_data = {
+    'revenue': 15200000000,
+    'expenses': {'cogs': 8320000000, 'operating': 2900000000, 'tax': 620000000},
+    'assets': {'current': 8500000000, 'inventory': 1200000000},
+    'liabilities': {'current': 4200000000}
+}
+
+ratios = calculate_financial_ratios(**financial_data)
+print(f"Operating Margin: {ratios['operating_margin']}%")
+print(f"Current Ratio: {ratios['current_ratio']}")</code></pre>
+                </div>
+                
+                <aside class="notes">Python code with proper syntax highlighting and line-by-line reveal.</aside>
+            </section>
+
+            <!-- Slide 5: Mathematical Equations -->
+            <section>
+                <h2>Financial Formulas</h2>
+                <div style="background: #f0f7ff; padding: 20px; border-radius: 10px; margin-bottom: 20px;">
+                    <h3>Discounted Cash Flow (DCF)</h3>
+                    \[
+                    V_0 = \sum_{t=1}^{n} \frac{CF_t}{(1 + r)^t} + \frac{TV}{(1 + r)^n}
+                    \]
+                    <p>Where Terminal Value is:</p>
+                    \[
+                    TV = \frac{CF_{n+1}}{r - g}
+                    \]
+                </div>
+                
+                <div style="background: #f0f7ff; padding: 20px; border-radius: 10px;">
+                    <h3>Sharpe Ratio</h3>
+                    \[
+                    S = \frac{\mathbb{E}[R_p - R_f]}{\sigma_p}
+                    \]
+                    <p>Measures risk-adjusted returns</p>
+                </div>
+                
+                <aside class="notes">Key financial formulas used in valuation and risk analysis.</aside>
+            </section>
+
+            <!-- Slide 6: Another Code Example -->
+            <section>
+                <h2>Data Analysis Code</h2>
+                <p>More Python code with syntax highlighting:</p>
+                
+                <div class="code-container">
+                    <pre><code class="language-python" data-line-numbers="1-4|6-12|14-20">import pandas as pd
+import numpy as np
+import matplotlib.pyplot as plt
+import seaborn as sns
+
+# Load and analyze financial data
+def analyze_financial_data(filepath):
+    """Analyze quarterly financial data"""
+    df = pd.read_csv(filepath)
+    
+    # Calculate quarterly growth
+    df['revenue_growth'] = df['revenue'].pct_change() * 100
+    df['profit_growth'] = df['net_income'].pct_change() * 100
+    
+    # Calculate rolling averages
+    df['revenue_ma'] = df['revenue'].rolling(window=4).mean()
+    df['margin_ma'] = df['operating_margin'].rolling(window=4).mean()
+    
+    return df
+
+# Generate financial report
+def generate_report(df):
+    """Generate summary financial report"""
+    latest = df.iloc[-1]
+    report = f"""
+    Quarterly Financial Report
+    =========================
+    Revenue: ${latest['revenue']:,.2f}
+    Net Income: ${latest['net_income']:,.2f}
+    Operating Margin: {latest['operating_margin']:.2f}%
+    Revenue Growth: {latest['revenue_growth']:.2f}%
+    """
+    return report</code></pre>
+                </div>
+                
+                <aside class="notes">Additional Python code showing financial data analysis.</aside>
+            </section>
+
+            <!-- Slide 7: Conclusion -->
+            <section>
+                <h2>Conclusion & Contact</h2>
+                <div class="financial-card fragment">
+                    <h3>Strong Q4 Performance</h3>
+                    <p>Record revenue and margin expansion achieved</p>
+                </div>
+                <div class="financial-card fragment">
+                    <h3>Positive Outlook</h3>
+                    <p>Strong fundamentals support 2024 growth projections</p>
+                </div>
+                <div class="financial-card fragment fade-up">
+                    <h3>Contact Information</h3>
+                    <div class="email-badge" style="margin: 10px 0;">
+                        22f1001731@ds.study.iitm.ac.in
+                    </div>
+                    <p>Interactive Technical Report | RevealJS Presentation</p>
+                </div>
+                <aside class="notes">Summary of key findings and contact information.</aside>
+            </section>
+        </div>
+    </div>
+
+    <!-- RevealJS Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/dist/reveal.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/markdown/markdown.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/highlight/highlight.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/notes/notes.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.5.0/plugin/math/math.js"></script>
+    
+    <script>
+        // Initialize RevealJS with all plugins
+        Reveal.initialize({
+            hash: true,
+            controls: true,
+            progress: true,
+            center: true,
+            transition: 'slide',
+            
+            // Plugins
+            plugins: [ 
+                RevealMarkdown, 
+                RevealHighlight,  // This enables syntax highlighting
+                RevealNotes, 
+                RevealMath.KaTeX 
+            ],
+            
+            // Highlight.js configuration
+            highlight: {
+                highlightOnLoad: true
+            }
+        });
+        
+        // Manually trigger highlighting for all code blocks
+        document.addEventListener('DOMContentLoaded', (event) => {
+            document.querySelectorAll('pre code').forEach((block) => {
+                hljs.highlightBlock(block);
+            });
+        });
+    </script>
+</body>
+</html>
